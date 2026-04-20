@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Morgan | Frontend Portfolio</title>
+    <meta
+      name="description"
+      content="A modern responsive frontend portfolio website for Alex Morgan, a creative frontend developer."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a href="#hero" class="logo">Alex<span>.</span></a>
+
+      <button class="menu-toggle" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section">
+        <div class="hero-content fade-in">
+          <p class="eyebrow">Frontend Developer</p>
+          <h1>Hi, I'm Alex Morgan.</h1>
+          <h2>I build clean, responsive web experiences.</h2>
+          <p class="hero-text">
+            I create fast, accessible, and polished websites using HTML, CSS,
+            and JavaScript. My focus is turning ideas into professional digital
+            products that look great on every screen.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary-btn click-bounce">View Projects</a>
+            <a href="#contact" class="btn secondary-btn">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-card fade-in delay-1">
+          <div class="status-dot"></div>
+          <p>Available for new work</p>
+          <strong>Modern UI, smooth interactions, responsive layouts.</strong>
+        </div>
+      </section>
+
+      <section id="about" class="about section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>Design-minded development with attention to detail.</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            I enjoy building websites that feel simple, useful, and refined. My
+            work combines strong layout fundamentals, thoughtful animation, and
+            clean code that is easy to understand and maintain.
+          </p>
+          <div class="skills-card">
+            <h3>Skills</h3>
+            <ul class="skills-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive Design</li>
+              <li>Accessibility</li>
+              <li>UI Animation</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects section reveal">
+        <div class="section-heading centered">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-number">01</div>
+            <h3>Agency Landing Page</h3>
+            <p>
+              A polished marketing page with responsive sections, animated cards,
+              and strong calls to action for a creative studio.
+            </p>
+            <a href="#contact" class="project-link click-bounce">View Details</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-number">02</div>
+            <h3>Dashboard UI</h3>
+            <p>
+              A sleek analytics interface focused on clear data presentation,
+              reusable components, and mobile-friendly layouts.
+            </p>
+            <a href="#contact" class="project-link click-bounce">View Details</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-number">03</div>
+            <h3>Portfolio System</h3>
+            <p>
+              A personal website template with smooth scrolling, subtle reveals,
+              and a professional dark visual direction.
+            </p>
+            <a href="#contact" class="project-link click-bounce">View Details</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section reveal">
+        <div class="contact-info">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's build something useful and memorable.</h2>
+          <p>
+            Have a project in mind or want to collaborate? Send a message and I
+            will get back to you soon.
+          </p>
+          <a href="mailto:alex@example.com" class="email-link">alex@example.com</a>
+        </div>
+
+        <form class="contact-form">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your name" required />
+
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell me about your project" required></textarea>
+
+          <button type="submit" class="btn primary-btn click-bounce">Send Message</button>
+          <p class="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Alex Morgan. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#hero">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
