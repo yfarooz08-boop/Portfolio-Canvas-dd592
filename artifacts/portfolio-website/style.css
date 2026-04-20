@@ -561,6 +561,7 @@ textarea {
 .highlight-card,
 .pricing-card,
 .payment-box,
+.delivery-warning,
 .process-card,
 .contact-form {
   background: rgba(18, 23, 34, 0.82);
@@ -885,6 +886,46 @@ textarea {
   box-shadow: 0 0 0 5px rgba(94, 234, 212, 0.14);
 }
 
+.delivery-warning {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 18px;
+  align-items: start;
+  margin-top: 24px;
+  padding: 28px;
+  border-color: rgba(251, 191, 36, 0.34);
+  background:
+    linear-gradient(135deg, rgba(251, 191, 36, 0.1), rgba(18, 23, 34, 0.88)),
+    rgba(18, 23, 34, 0.82);
+  animation: warningPulse 4.5s ease-in-out infinite;
+}
+
+.warning-mark {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: #1a1200;
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  border-radius: 16px;
+  font-size: 1.45rem;
+  font-weight: 900;
+  box-shadow: 0 0 0 8px rgba(251, 191, 36, 0.1);
+}
+
+.delivery-warning h3 {
+  margin-bottom: 10px;
+  font-size: 1.25rem;
+}
+
+.delivery-warning p {
+  color: var(--muted);
+}
+
+.delivery-warning p + p {
+  margin-top: 10px;
+}
+
 .process {
   padding-top: 70px;
 }
@@ -977,6 +1018,12 @@ textarea {
   border-radius: 16px;
   outline: none;
   transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.field-note {
+  margin-top: -4px;
+  color: var(--muted);
+  font-size: 0.86rem;
 }
 
 .contact-form select {
@@ -1185,6 +1232,17 @@ textarea {
   }
 }
 
+@keyframes warningPulse {
+  0%,
+  100% {
+    box-shadow: var(--shadow);
+  }
+
+  50% {
+    box-shadow: 0 24px 90px rgba(251, 191, 36, 0.12);
+  }
+}
+
 @media (max-width: 980px) {
   .hero,
   .about-grid,
@@ -1216,6 +1274,10 @@ textarea {
   }
 
   .payment-box {
+    grid-template-columns: 1fr;
+  }
+
+  .delivery-warning {
     grid-template-columns: 1fr;
   }
 }
@@ -1349,6 +1411,7 @@ textarea {
   .highlight-card,
   .pricing-card,
   .payment-box,
+  .delivery-warning,
   .process-card,
   .contact-form {
     padding: 22px;

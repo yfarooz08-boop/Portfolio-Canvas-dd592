@@ -87,11 +87,12 @@ contactForm.addEventListener("submit", (event) => {
   const service = document.querySelector("#service").value;
   const budget = document.querySelector("#budget").value;
   const timeline = document.querySelector("#timeline").value;
+  const googleAccount = document.querySelector("#googleAccount").value.trim();
   const message = document.querySelector("#message").value.trim();
 
   const subject = encodeURIComponent(`Website request from ${name}`);
   const body = encodeURIComponent(
-    `Name: ${name}\nEmail: ${email}\nService needed: ${service}\nBudget / payment option: ${budget}\nTimeline: ${timeline}\nUPI ID noted: 8082029582@fam\n\nProject details:\n${message}`
+    `Name: ${name}\nEmail: ${email}\nService needed: ${service}\nBudget / payment option: ${budget}\nTimeline: ${timeline}\nProject Google account email: ${googleAccount || "Not provided"}\nPassword sharing: Not required and should not be shared\nUPI ID noted: 8082029582@fam\n\nProject details:\n${message}`
   );
 
   window.location.href = `mailto:yasirlone831@gmail.com?subject=${subject}&body=${body}`;

@@ -239,6 +239,24 @@
             <button class="copy-upi click-bounce" type="button">Copy UPI</button>
           </div>
         </div>
+
+        <div class="delivery-warning">
+          <div class="warning-mark">!</div>
+          <div>
+            <h3>Important Delivery & Account Safety Note</h3>
+            <p>
+              The completed website or final website files will be delivered
+              after payment is confirmed. To keep everything safe and
+              transparent, clients should never share their Google password.
+            </p>
+            <p>
+              If a Google account is needed for the website setup, please create
+              a new Google account for the project and share only the account
+              email or invite me as a collaborator. You stay in control of your
+              own account and password.
+            </p>
+          </div>
+        </div>
       </section>
 
       <section id="process" class="process section reveal">
@@ -312,6 +330,10 @@
             <option value="This week">This week</option>
             <option value="Not urgent">Not urgent</option>
           </select>
+
+          <label for="googleAccount">Project Google account email</label>
+          <input id="googleAccount" type="email" placeholder="Optional - never share your password" />
+          <p class="field-note">Only enter a Google email for the project. Do not send any password.</p>
 
           <label for="message">Message</label>
           <textarea id="message" rows="5" placeholder="Tell me your business name, website idea, pages needed, or bug details" required></textarea>
