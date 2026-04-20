@@ -31,6 +31,7 @@
         <a href="#hero">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
         <a href="#process">Process</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -179,6 +180,67 @@
         </div>
       </section>
 
+      <section id="pricing" class="pricing section reveal">
+        <div class="section-heading centered">
+          <p class="eyebrow">Pricing & Payment</p>
+          <h2>Clear pricing before work starts</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card featured-price">
+            <div class="price-badge">Best for new websites</div>
+            <h3>Full Website Build</h3>
+            <p>
+              A complete responsive frontend website for a small business,
+              personal brand, shop, or service page.
+            </p>
+            <div class="price-row">
+              <strong>$20</strong>
+              <span>Approx. ₹1,670</span>
+            </div>
+            <ul class="price-list">
+              <li>Modern landing page design</li>
+              <li>Mobile, tablet, and desktop responsive</li>
+              <li>Clean HTML, CSS, and JavaScript</li>
+              <li>Smooth sections and animations</li>
+            </ul>
+            <a href="#contact" class="btn primary-btn click-bounce">Request Full Website</a>
+          </article>
+
+          <article class="pricing-card">
+            <div class="price-badge soft">Depends on bug size</div>
+            <h3>Bug Fixing</h3>
+            <p>
+              Frontend fixes for broken layouts, spacing issues, mobile
+              problems, buttons, forms, and small website errors.
+            </p>
+            <div class="price-row">
+              <strong>Custom</strong>
+              <span>Charged according to bug size</span>
+            </div>
+            <ul class="price-list">
+              <li>Small fixes cost less</li>
+              <li>Larger issues are reviewed first</li>
+              <li>Clear price shared before work</li>
+              <li>No confusion after review</li>
+            </ul>
+            <a href="#contact" class="btn secondary-btn click-bounce">Ask for Bug Fix</a>
+          </article>
+        </div>
+
+        <div class="payment-box">
+          <div>
+            <p class="eyebrow">Payment Info</p>
+            <h3>UPI Payment</h3>
+            <p>Use this UPI ID after the project details and price are confirmed.</p>
+          </div>
+          <div class="upi-card">
+            <span>UPI ID</span>
+            <strong id="upiId">8082029582@fam</strong>
+            <button class="copy-upi click-bounce" type="button">Copy UPI</button>
+          </div>
+        </div>
+      </section>
+
       <section id="process" class="process section reveal">
         <div class="section-heading centered">
           <p class="eyebrow">Process</p>
@@ -234,8 +296,25 @@
             <option value="Bug fixes">Bug fixes</option>
           </select>
 
+          <label for="budget">Budget / Payment plan</label>
+          <select id="budget" required>
+            <option value="">Choose budget option</option>
+            <option value="Full website - $20 / approx ₹1,670">Full website - $20 / approx ₹1,670</option>
+            <option value="Bug fixing - price after review">Bug fixing - price after review</option>
+            <option value="Website changes - discuss first">Website changes - discuss first</option>
+          </select>
+
+          <label for="timeline">When do you need it?</label>
+          <select id="timeline" required>
+            <option value="">Choose timeline</option>
+            <option value="As soon as possible">As soon as possible</option>
+            <option value="Within a few days">Within a few days</option>
+            <option value="This week">This week</option>
+            <option value="Not urgent">Not urgent</option>
+          </select>
+
           <label for="message">Message</label>
-          <textarea id="message" rows="5" placeholder="Tell me what website help you need" required></textarea>
+          <textarea id="message" rows="5" placeholder="Tell me your business name, website idea, pages needed, or bug details" required></textarea>
 
           <button type="submit" class="btn primary-btn click-bounce">Send Message</button>
           <p class="form-message" aria-live="polite"></p>

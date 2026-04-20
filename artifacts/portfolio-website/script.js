@@ -6,6 +6,8 @@ const revealElements = document.querySelectorAll(".reveal");
 const clickableButtons = document.querySelectorAll(".click-bounce");
 const contactForm = document.querySelector(".contact-form");
 const formMessage = document.querySelector(".form-message");
+const copyUpiButton = document.querySelector(".copy-upi");
+const upiId = document.querySelector("#upiId");
 
 menuToggle.addEventListener("click", () => {
   menuToggle.classList.toggle("open");
@@ -60,17 +62,36 @@ clickableButtons.forEach((button) => {
   });
 });
 
+copyUpiButton.addEventListener("click", async () => {
+  const paymentId = upiId.textContent.trim();
+
+  try {
+    await navigator.clipboard.writeText(paymentId);
+    copyUpiButton.textContent = "Copied";
+    copyUpiButton.classList.add("copied");
+  } catch {
+    copyUpiButton.textContent = paymentId;
+  }
+
+  setTimeout(() => {
+    copyUpiButton.textContent = "Copy UPI";
+    copyUpiButton.classList.remove("copied");
+  }, 1800);
+});
+
 contactForm.addEventListener("submit", (event) => {
   event.preventDefault();
 
   const name = document.querySelector("#name").value.trim();
   const email = document.querySelector("#email").value.trim();
   const service = document.querySelector("#service").value;
+  const budget = document.querySelector("#budget").value;
+  const timeline = document.querySelector("#timeline").value;
   const message = document.querySelector("#message").value.trim();
 
   const subject = encodeURIComponent(`Website request from ${name}`);
   const body = encodeURIComponent(
-    `Name: ${name}\nEmail: ${email}\nService: ${service}\n\nMessage:\n${message}`
+    `Name: ${name}\nEmail: ${email}\nService needed: ${service}\nBudget / payment option: ${budget}\nTimeline: ${timeline}\nUPI ID noted: 8082029582@fam\n\nProject details:\n${message}`
   );
 
   window.location.href = `mailto:yasirlone831@gmail.com?subject=${subject}&body=${body}`;

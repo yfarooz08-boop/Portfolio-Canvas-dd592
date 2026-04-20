@@ -254,7 +254,8 @@ textarea {
 }
 
 .btn:hover,
-.service-link:hover {
+.service-link:hover,
+.copy-upi:hover {
   transform: translateY(-4px);
 }
 
@@ -558,6 +559,8 @@ textarea {
 .skills-card,
 .service-card,
 .highlight-card,
+.pricing-card,
+.payment-box,
 .process-card,
 .contact-form {
   background: rgba(18, 23, 34, 0.82);
@@ -641,6 +644,7 @@ textarea {
   padding: 28px;
   overflow: hidden;
   transition: transform 0.28s ease, border-color 0.28s ease, background 0.28s ease;
+  animation: cardBreath 7s ease-in-out infinite;
 }
 
 .service-card::after {
@@ -656,6 +660,14 @@ textarea {
   transform: translateY(-10px);
   border-color: rgba(94, 234, 212, 0.4);
   background: var(--card-light);
+}
+
+.service-card:nth-child(2) {
+  animation-delay: 0.6s;
+}
+
+.service-card:nth-child(3) {
+  animation-delay: 1.2s;
 }
 
 .service-number {
@@ -682,6 +694,197 @@ textarea {
   transition: transform 0.25s ease, color 0.25s ease;
 }
 
+.pricing {
+  padding-top: 70px;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.pricing-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 520px;
+  padding: 32px;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+}
+
+.pricing-card::before {
+  content: "";
+  position: absolute;
+  inset: -35% auto auto -15%;
+  width: 260px;
+  height: 260px;
+  background: radial-gradient(circle, rgba(94, 234, 212, 0.18), transparent 68%);
+  animation: priceGlow 5s ease-in-out infinite alternate;
+}
+
+.pricing-card:hover {
+  transform: translateY(-10px) scale(1.01);
+  border-color: rgba(94, 234, 212, 0.42);
+  background: var(--card-light);
+}
+
+.featured-price {
+  border-color: rgba(94, 234, 212, 0.35);
+}
+
+.price-badge {
+  position: relative;
+  align-self: flex-start;
+  margin-bottom: 22px;
+  padding: 9px 12px;
+  color: #031214;
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.price-badge.soft {
+  color: var(--accent);
+  background: rgba(94, 234, 212, 0.09);
+  border: 1px solid rgba(94, 234, 212, 0.22);
+}
+
+.pricing-card h3,
+.pricing-card p,
+.price-row,
+.price-list,
+.pricing-card .btn {
+  position: relative;
+}
+
+.pricing-card h3 {
+  margin-bottom: 14px;
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  letter-spacing: -0.045em;
+}
+
+.pricing-card p {
+  color: var(--muted);
+}
+
+.price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 14px;
+  margin: 28px 0;
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+}
+
+.price-row strong {
+  color: var(--text);
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 0.9;
+  letter-spacing: -0.07em;
+}
+
+.price-row span {
+  color: var(--accent);
+  font-weight: 900;
+}
+
+.price-list {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 30px;
+  list-style: none;
+}
+
+.price-list li {
+  position: relative;
+  padding-left: 26px;
+  color: var(--muted);
+}
+
+.price-list li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  background: var(--accent);
+  border-radius: 50%;
+  box-shadow: 0 0 0 6px rgba(94, 234, 212, 0.1);
+}
+
+.pricing-card .btn {
+  margin-top: auto;
+}
+
+.payment-box {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24px;
+  align-items: center;
+  margin-top: 24px;
+  padding: 28px;
+}
+
+.payment-box h3 {
+  margin-bottom: 8px;
+  font-size: 1.5rem;
+}
+
+.payment-box p:not(.eyebrow) {
+  color: var(--muted);
+}
+
+.upi-card {
+  display: grid;
+  gap: 8px;
+  min-width: 280px;
+  padding: 18px;
+  background: rgba(94, 234, 212, 0.08);
+  border: 1px solid rgba(94, 234, 212, 0.22);
+  border-radius: 22px;
+}
+
+.upi-card span {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.upi-card strong {
+  color: var(--text);
+  font-size: 1.3rem;
+  overflow-wrap: anywhere;
+}
+
+.copy-upi {
+  justify-self: start;
+  min-height: 40px;
+  padding: 0 14px;
+  color: #031214;
+  background: var(--accent);
+  border: 0;
+  border-radius: 999px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.copy-upi.copied {
+  box-shadow: 0 0 0 5px rgba(94, 234, 212, 0.14);
+}
+
 .process {
   padding-top: 70px;
 }
@@ -696,6 +899,12 @@ textarea {
   position: relative;
   padding: 26px;
   overflow: hidden;
+  transition: transform 0.28s ease, border-color 0.28s ease;
+}
+
+.process-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(94, 234, 212, 0.35);
 }
 
 .process-card::before {
@@ -953,6 +1162,29 @@ textarea {
   }
 }
 
+@keyframes cardBreath {
+  0%,
+  100% {
+    box-shadow: var(--shadow);
+  }
+
+  50% {
+    box-shadow: 0 24px 90px rgba(34, 211, 238, 0.13);
+  }
+}
+
+@keyframes priceGlow {
+  from {
+    transform: translate(0, 0) scale(0.9);
+    opacity: 0.5;
+  }
+
+  to {
+    transform: translate(60px, 35px) scale(1.15);
+    opacity: 0.9;
+  }
+}
+
 @media (max-width: 980px) {
   .hero,
   .about-grid,
@@ -978,8 +1210,13 @@ textarea {
   }
 
   .highlight-grid,
+  .pricing-grid,
   .process-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .payment-box {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -1069,8 +1306,14 @@ textarea {
   }
 
   .highlight-grid,
+  .pricing-grid,
   .process-grid {
     grid-template-columns: 1fr;
+  }
+
+  .payment-box,
+  .upi-card {
+    min-width: 0;
   }
 
   .footer {
@@ -1104,6 +1347,8 @@ textarea {
   .skills-card,
   .service-card,
   .highlight-card,
+  .pricing-card,
+  .payment-box,
   .process-card,
   .contact-form {
     padding: 22px;
