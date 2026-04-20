@@ -62,6 +62,6 @@ clickableButtons.forEach((button) => {
 
 contactForm.addEventListener("submit", (event) => {
   event.preventDefault();
-  formMessage.textContent = "Thanks! Your message UI is ready to connect.";
+  formMessage.textContent = "Thanks! Your message is ready to send to Yasir.";
   contactForm.reset();
 });
