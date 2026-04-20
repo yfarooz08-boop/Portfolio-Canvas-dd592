@@ -65,6 +65,7 @@ a {
 
 button,
 input,
+select,
 textarea {
   font: inherit;
 }
@@ -201,6 +202,23 @@ textarea {
   border-left: 3px solid var(--accent);
   font-size: 1.03rem;
   font-weight: 700;
+}
+
+.trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.trust-pill {
+  padding: 9px 13px;
+  color: var(--text);
+  background: rgba(94, 234, 212, 0.08);
+  border: 1px solid rgba(94, 234, 212, 0.2);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 800;
 }
 
 .hero-actions {
@@ -539,6 +557,8 @@ textarea {
 
 .skills-card,
 .service-card,
+.highlight-card,
+.process-card,
 .contact-form {
   background: rgba(18, 23, 34, 0.82);
   border: 1px solid var(--border);
@@ -570,6 +590,43 @@ textarea {
   border-radius: 999px;
   font-size: 0.93rem;
   font-weight: 700;
+}
+
+.highlights {
+  padding-top: 20px;
+}
+
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.highlight-card {
+  padding: 26px;
+  transition: transform 0.28s ease, border-color 0.28s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(94, 234, 212, 0.35);
+}
+
+.highlight-card strong {
+  display: inline-flex;
+  margin-bottom: 18px;
+  color: var(--accent);
+  font-size: 0.88rem;
+  letter-spacing: 0.12em;
+}
+
+.highlight-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.22rem;
+}
+
+.highlight-card p {
+  color: var(--muted);
 }
 
 .service-grid {
@@ -625,6 +682,59 @@ textarea {
   transition: transform 0.25s ease, color 0.25s ease;
 }
 
+.process {
+  padding-top: 70px;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.process-card {
+  position: relative;
+  padding: 26px;
+  overflow: hidden;
+}
+
+.process-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 26px;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(var(--accent), transparent);
+  opacity: 0.35;
+}
+
+.process-card span,
+.process-card h3,
+.process-card p {
+  position: relative;
+  display: block;
+  padding-left: 22px;
+}
+
+.process-card span {
+  margin-bottom: 18px;
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.process-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.15rem;
+}
+
+.process-card p {
+  color: var(--muted);
+}
+
 .contact-info .email-link {
   display: inline-block;
   margin-top: 24px;
@@ -648,6 +758,7 @@ textarea {
 }
 
 .contact-form input,
+.contact-form select,
 .contact-form textarea {
   width: 100%;
   padding: 14px 16px;
@@ -659,11 +770,17 @@ textarea {
   transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
 }
 
+.contact-form select {
+  appearance: none;
+  cursor: pointer;
+}
+
 .contact-form textarea {
   resize: vertical;
 }
 
 .contact-form input:focus,
+.contact-form select:focus,
 .contact-form textarea:focus {
   border-color: rgba(94, 234, 212, 0.75);
   background: rgba(255, 255, 255, 0.07);
@@ -859,6 +976,11 @@ textarea {
   .service-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+  .highlight-grid,
+  .process-grid {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 @media (max-width: 720px) {
@@ -946,6 +1068,11 @@ textarea {
     grid-template-columns: 1fr;
   }
 
+  .highlight-grid,
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
   .footer {
     flex-direction: column;
     align-items: flex-start;
@@ -976,6 +1103,8 @@ textarea {
   .hero-card,
   .skills-card,
   .service-card,
+  .highlight-card,
+  .process-card,
   .contact-form {
     padding: 22px;
     border-radius: 22px;

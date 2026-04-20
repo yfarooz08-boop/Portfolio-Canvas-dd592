@@ -62,6 +62,18 @@ clickableButtons.forEach((button) => {
 
 contactForm.addEventListener("submit", (event) => {
   event.preventDefault();
-  formMessage.textContent = "Thanks! Your message is ready to send to Yasir.";
+
+  const name = document.querySelector("#name").value.trim();
+  const email = document.querySelector("#email").value.trim();
+  const service = document.querySelector("#service").value;
+  const message = document.querySelector("#message").value.trim();
+
+  const subject = encodeURIComponent(`Website request from ${name}`);
+  const body = encodeURIComponent(
+    `Name: ${name}\nEmail: ${email}\nService: ${service}\n\nMessage:\n${message}`
+  );
+
+  window.location.href = `mailto:yasirlone831@gmail.com?subject=${subject}&body=${body}`;
+  formMessage.textContent = "Opening your email app with the message ready for Yasir.";
   contactForm.reset();
 });

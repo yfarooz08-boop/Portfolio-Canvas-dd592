@@ -31,6 +31,7 @@
         <a href="#hero">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
+        <a href="#process">Process</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
@@ -50,6 +51,11 @@
             “A strong frontend makes visitors trust your business before they
             read a single word.”
           </blockquote>
+          <div class="trust-row" aria-label="Website benefits">
+            <span class="trust-pill">Mobile friendly</span>
+            <span class="trust-pill">Clean code</span>
+            <span class="trust-pill">Fast updates</span>
+          </div>
           <div class="hero-actions">
             <a href="#services" class="btn primary-btn click-bounce">See Services</a>
             <a href="#contact" class="btn secondary-btn">Contact Me</a>
@@ -115,6 +121,26 @@
         </div>
       </section>
 
+      <section class="highlights section reveal">
+        <div class="highlight-grid">
+          <article class="highlight-card">
+            <strong>01</strong>
+            <h3>Built for real visitors</h3>
+            <p>Pages are designed to be clear, easy to read, and simple to use on phones, tablets, and desktops.</p>
+          </article>
+          <article class="highlight-card">
+            <strong>02</strong>
+            <h3>Focused on business goals</h3>
+            <p>Your website should explain what you do, build trust, and help customers contact you quickly.</p>
+          </article>
+          <article class="highlight-card">
+            <strong>03</strong>
+            <h3>Easy to improve later</h3>
+            <p>Clean HTML, CSS, and JavaScript make future changes, new sections, and bug fixes easier.</p>
+          </article>
+        </div>
+      </section>
+
       <section id="services" class="services section reveal">
         <div class="section-heading centered">
           <p class="eyebrow">Services</p>
@@ -153,6 +179,35 @@
         </div>
       </section>
 
+      <section id="process" class="process section reveal">
+        <div class="section-heading centered">
+          <p class="eyebrow">Process</p>
+          <h2>Simple steps from idea to finished frontend</h2>
+        </div>
+        <div class="process-grid">
+          <article class="process-card">
+            <span>Step 1</span>
+            <h3>Tell me what you need</h3>
+            <p>Share the type of website, pages, content, or bugs you want fixed.</p>
+          </article>
+          <article class="process-card">
+            <span>Step 2</span>
+            <h3>I plan the layout</h3>
+            <p>I organize the sections so your website is clear and easy for users to understand.</p>
+          </article>
+          <article class="process-card">
+            <span>Step 3</span>
+            <h3>I build the frontend</h3>
+            <p>I create responsive HTML, CSS, and JavaScript with smooth interactions.</p>
+          </article>
+          <article class="process-card">
+            <span>Step 4</span>
+            <h3>You review it</h3>
+            <p>Small changes can be made so the final website matches what you need.</p>
+          </article>
+        </div>
+      </section>
+
       <section id="contact" class="contact section reveal">
         <div class="contact-info">
           <p class="eyebrow">Contact</p>
@@ -170,6 +225,14 @@
 
           <label for="email">Email</label>
           <input id="email" type="email" placeholder="you@example.com" required />
+
+          <label for="service">What do you need?</label>
+          <select id="service" required>
+            <option value="">Choose a service</option>
+            <option value="Full website build">Full website build</option>
+            <option value="Website changes">Website changes</option>
+            <option value="Bug fixes">Bug fixes</option>
+          </select>
 
           <label for="message">Message</label>
           <textarea id="message" rows="5" placeholder="Tell me what website help you need" required></textarea>
